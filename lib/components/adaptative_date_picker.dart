@@ -50,8 +50,8 @@ class AdaptativeDatePicker extends StatelessWidget {
                         : 'Data selecionada: ${DateFormat('dd/MM/y').format(selectedDate)}',
                   ),
                 ),
-                FlatButton(
-                  textColor: Theme.of(context).primaryColor,
+                TextButton(
+                  style: TextButton.styleFrom(foregroundColor: Theme.of(context).primaryColor),
                   child: Text(
                     'Selecionar data',
                     style: TextStyle(

@@ -20,9 +20,11 @@ class AdaptativeButton extends StatelessWidget {
             onPressed: onPressed,
             padding: EdgeInsets.symmetric(horizontal: 20),
           )
-        : RaisedButton(
-            color: Theme.of(context).primaryColor,
-            textColor: Theme.of(context).textTheme.button.color,
+        : ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Theme.of(context).primaryColor,
+              foregroundColor: Theme.of(context).textTheme.button.color,
+            ),
             child: Text(label),
             onPressed: onPressed,
           );
