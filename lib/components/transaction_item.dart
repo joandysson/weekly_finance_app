@@ -64,11 +64,11 @@ class _TransactionItemState extends State<TransactionItem> {
           DateFormat('dd MM y').format(widget.tr.date),
         ),
         trailing: MediaQuery.of(context).size.width > 412
-            ? FlatButton.icon(
+            ? TextButton.icon(
                 onPressed: () => widget.onRemove(widget.tr.id),
                 icon: Icon(Icons.delete),
                 label: Text('Excluir'),
-                textColor: Theme.of(context).errorColor,
+                style: TextButton.styleFrom(foregroundColor: Theme.of(context).errorColor),
               )
             : IconButton(
                 icon: Icon(Icons.delete),
